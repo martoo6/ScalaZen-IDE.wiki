@@ -1,3 +1,4 @@
 Welcome to the ScalaZen-IDE wiki!
 
-[[Overview|overview-ref]]
+[[Overview|Overview]]  
+[[Internals|Internals]]  
